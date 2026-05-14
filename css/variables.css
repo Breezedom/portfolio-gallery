@@ -1,0 +1,83 @@
+:root {
+  /* === Color Palette: Japanese soft aesthetic === */
+  --c-bg-primary:      #FFF8F0;
+  --c-bg-secondary:    #FFF5F5;
+  --c-bg-tertiary:     #FDF6EE;
+
+  --c-accent-pink:     #F2D0D0;
+  --c-accent-pink-lt:  #FCE8E8;
+  --c-accent-gold:     #E8D5B7;
+  --c-accent-gold-lt:  #F0E6D3;
+  --c-accent-gold-dp:  #C9A96E;
+
+  --c-text-primary:    #3A3A3A;
+  --c-text-secondary:  #7A7A7A;
+  --c-text-light:      #A8A8A8;
+  --c-text-white:      #FFFFFF;
+
+  --c-glass-bg:        rgba(255, 255, 255, 0.35);
+  --c-glass-border:    rgba(255, 255, 255, 0.5);
+  --c-glass-shadow:    rgba(0, 0, 0, 0.06);
+  --c-glass-shadow-hv: rgba(0, 0, 0, 0.10);
+
+  --c-overlay:         rgba(255, 248, 240, 0.92);
+
+  /* === Typography === */
+  --ff-heading: 'Noto Serif SC', 'Noto Serif', 'Georgia', serif;
+  --ff-body:    'Noto Sans SC', 'Noto Sans', 'Segoe UI', sans-serif;
+  --ff-accent:  'Zen Maru Gothic', 'Hiragino Maru Gothic ProN', serif;
+
+  --fs-xs:   0.75rem;
+  --fs-sm:   0.875rem;
+  --fs-base: 1rem;
+  --fs-md:   1.125rem;
+  --fs-lg:   1.5rem;
+  --fs-xl:   2rem;
+  --fs-2xl:  2.5rem;
+  --fs-3xl:  3.5rem;
+
+  --fw-light:   300;
+  --fw-regular: 400;
+  --fw-medium:  500;
+  --fw-bold:    700;
+
+  --lh-tight:   1.2;
+  --lh-base:    1.6;
+  --lh-loose:   1.8;
+
+  /* === Spacing === */
+  --section-padding-y: 120px;
+  --section-padding-x: 24px;
+  --container-max: 1100px;
+  --container-narrow: 800px;
+
+  --space-xs:  4px;
+  --space-sm:  8px;
+  --space-md:  16px;
+  --space-lg:  24px;
+  --space-xl:  32px;
+  --space-2xl: 40px;
+  --space-3xl: 64px;
+  --space-4xl: 80px;
+
+  /* === Borders & Radii === */
+  --radius-card:   16px;
+  --radius-btn:    8px;
+  --radius-image:  12px;
+  --radius-circle: 50%;
+
+  /* === Glassmorphism === */
+  --glass-blur: 20px;
+
+  /* === Transitions === */
+  --t-ease:         0.3s ease;
+  --t-smooth:       0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  --t-bounce:       0.5s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+
+  /* === Z-index layers === */
+  --z-bg:       0;
+  --z-content:  1;
+  --z-header:   100;
+  --z-overlay:  200;
+  --z-modal:    300;
+}

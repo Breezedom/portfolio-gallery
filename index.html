@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio Gallery</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&family=Noto+Serif+SC:wght@400;600;700&family=Zen+Maru+Gothic:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/sections.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <!-- Background light orbs -->
+  <div class="bg-orb bg-orb--1"></div>
+  <div class="bg-orb bg-orb--2"></div>
+  <div class="bg-orb bg-orb--3"></div>
+
+  <!-- Cursor glow -->
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="header__inner">
+      <a href="#hero" class="header__logo">Portfolio</a>
+      <nav class="nav" id="nav">
+        <ul class="nav__list">
+          <li><a href="#hero" class="nav__link active" data-section="hero">Top</a></li>
+          <li><a href="#works" class="nav__link" data-section="works">Works</a></li>
+          <li><a href="#journal" class="nav__link" data-section="journal">Journal</a></li>
+          <li><a href="#about" class="nav__link" data-section="about">About</a></li>
+        </ul>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span class="hamburger__line"></span>
+        <span class="hamburger__line"></span>
+        <span class="hamburger__line"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    <!-- Hero -->
+    <section class="section hero" id="hero">
+      <div class="hero__content">
+        <p class="hero__greeting" id="heroGreeting"></p>
+        <h1 class="hero__name" id="heroName"></h1>
+        <p class="hero__tagline" id="heroTagline"></p>
+        <p class="hero__description" id="heroDesc"></p>
+        <div class="hero__cta">
+          <a href="#works" class="btn btn--primary">View Works</a>
+          <a href="#about" class="btn btn--ghost">About</a>
+        </div>
+      </div>
+      <div class="hero__decoration">
+        <span class="hero__circle"></span>
+        <span class="hero__vertical-text">portfolio</span>
+      </div>
+    </section>
+
+    <!-- Works -->
+    <section class="section works" id="works">
+      <div class="section-header">
+        <span class="section-header__number">01</span>
+        <h2 class="section-header__title">Works</h2>
+        <p class="section-header__subtitle">Portfolio</p>
+        <div class="section-header__line"></div>
+      </div>
+      <div class="works__grid" id="worksGrid"></div>
+    </section>
+
+    <!-- Journal -->
+    <section class="section journal" id="journal">
+      <div class="section-header">
+        <span class="section-header__number">02</span>
+        <h2 class="section-header__title">Journal</h2>
+        <p class="section-header__subtitle">Daily Records</p>
+        <div class="section-header__line"></div>
+      </div>
+      <div class="journal__timeline" id="journalTimeline"></div>
+    </section>
+
+    <!-- About -->
+    <section class="section about" id="about">
+      <div class="section-header">
+        <span class="section-header__number">03</span>
+        <h2 class="section-header__title">About</h2>
+        <p class="section-header__subtitle">Profile</p>
+        <div class="section-header__line"></div>
+      </div>
+      <div class="about__content">
+        <div class="about__text glass-card" id="aboutBio"></div>
+        <div class="about__details" id="aboutDetails"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" id="footer">
+    <div class="footer__inner">
+      <div class="footer__info">
+        <p class="footer__name"></p>
+        <p class="footer__copyright" id="footerCopyright"></p>
+      </div>
+      <div class="footer__links" id="footerLinks"></div>
+    </div>
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+  </footer>
+
+  <!-- JS -->
+  <script src="js/data.js"></script>
+  <script src="js/navigation.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

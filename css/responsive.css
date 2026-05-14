@@ -1,0 +1,112 @@
+/* === Tablet: 768-1024px === */
+@media (max-width: 1024px) {
+  .works__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .about__content {
+    grid-template-columns: 1fr;
+  }
+  .journal__timeline::before {
+    left: 24px;
+  }
+  .journal-entry,
+  .journal-entry:nth-child(even) {
+    flex-direction: row !important;
+    padding-left: 48px;
+  }
+  .journal-entry__date {
+    min-width: 80px;
+  }
+  :root {
+    --fs-3xl: 2.8rem;
+  }
+}
+
+/* === Mobile: < 768px === */
+@media (max-width: 768px) {
+  :root {
+    --section-padding-y: 80px;
+    --fs-3xl: 2.2rem;
+    --fs-2xl: 1.8rem;
+    --fs-xl: 1.3rem;
+    --fs-lg: 1.2rem;
+  }
+
+  /* Hamburger visible */
+  .hamburger {
+    display: flex;
+  }
+
+  /* Off-canvas nav */
+  .nav {
+    position: fixed;
+    top: 0; right: -100%;
+    width: 70%;
+    max-width: 320px;
+    height: 100vh;
+    background: var(--c-overlay);
+    backdrop-filter: blur(24px);
+    -webkit-backdrop-filter: blur(24px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: right var(--t-smooth);
+    z-index: var(--z-overlay);
+  }
+  .nav.open {
+    right: 0;
+  }
+  .nav__list {
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-2xl);
+  }
+  .nav__link {
+    font-size: var(--fs-lg);
+  }
+
+  .works__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .journal__timeline::before {
+    left: 12px;
+  }
+  .journal-entry,
+  .journal-entry:nth-child(even) {
+    flex-direction: column !important;
+    padding-left: 24px;
+    gap: var(--space-sm);
+  }
+  .journal-entry__date {
+    min-width: auto;
+    padding-top: 0;
+  }
+
+  .about__content {
+    grid-template-columns: 1fr;
+  }
+
+  .footer__inner {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+/* === Small mobile: < 480px === */
+@media (max-width: 480px) {
+  :root {
+    --section-padding-x: 16px;
+    --fs-3xl: 1.8rem;
+  }
+  .hero__name {
+    font-size: var(--fs-2xl);
+  }
+  .hero__cta {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .hero__cta .btn {
+    text-align: center;
+  }
+}
