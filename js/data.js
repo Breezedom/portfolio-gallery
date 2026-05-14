@@ -38,7 +38,7 @@ const portfolioData = {
       id: 5,
       title: "Project Title Five",
       category: "Design",
-      description: "Minimalist poster designs inspired by Japanese print aesthetics.",
+      description: "Minimalist poster designs inspired.",
       image: ""
     },
     {
@@ -73,19 +73,19 @@ const portfolioData = {
   ],
   about: {
     bio: [
-      "A creative soul navigating the intersection of art, design, and technology. Based between dreaming and doing.",
-      "With a passion for Japanese aesthetics and minimalist design, every project is approached with intention and care. Believer in the beauty of imperfection — wabi-sabi."
+      "Passionate about painting, fond of thinking, perceive life with artistic brush and mind.",
+      "热爱绘画创作，乐于静心思考，在光影笔触中沉淀自我，以艺术感知生活."
     ],
     details: [
-      { label: "Interests", value: "Illustration, Photography, Typography, Tea Ceremony" },
-      { label: "Tools", value: "Procreate, Figma, VS Code, Analog Camera" },
-      { label: "Location", value: "Tokyo / Kyoto" }
+      { label: "Tools", value: "Sai, 豆包, 剪映, 即梦 " },
+      { label: "Interests", value: "IArt, Foodie" },
+      { label: "Location", value: "Reykjavik / Iceland" }
     ]
   },
   social: {
-    github: { url: "https://github.com/", label: "GitHub" },
-    twitter: { url: "https://twitter.com/", label: "Twitter" },
-    instagram: { url: "https://instagram.com/", label: "Instagram" }
+    mihuashi: { url: "https://www.mihuashi.com/", label: "米画师" },
+    xiaohongshu: { url: "https://www.xiaohongshu.com/", label: "小红书" },
+    github: { url: "https://github.com/", label: "GitHub" }
   },
   footer: {
     copyright: "© 2026 Your Name. All rights reserved."
